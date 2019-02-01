@@ -29,12 +29,17 @@ IF YOU HAVE ACCESS TO THE AWS ACCOUNT OF CRSLAB SKIP TO STEP 2
 1. Setting up the src files in crsRosTalker (described on the GitHub page as well).
 
 In index.js, change the APP_ID to 'amzn1.ask.skill.eea5d54f-9d79-4c03-9e84-e99afb892b72’ 
-NOTE :  APP_ID is the alexa Skill ID
+
 Install roslib inside of the src folder with
+
 npm install roslib
+
 Create a Lambda function on AWS, picking Blank function as a blueprint and setting Alexa Skills Kit as your trigger when prompted. (also make sure your region is N. Virginia in the top right corner)
+
 choose your name and Node.js 6.10 as your runtime
+
 Change the Code entry type to 'Upload a .ZIP file and upload the compressed src file
+
 Leave everything else alone except pick lambda_basic_execution as your role
 
 2. Log in to the CRSLAB Amazon Developer account with crslabasu@gmail.com and go to the Alexa tab -> Alexa Skills Kit.
