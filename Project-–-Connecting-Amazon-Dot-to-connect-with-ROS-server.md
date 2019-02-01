@@ -32,7 +32,7 @@ In index.js, change the APP_ID to 'amzn1.ask.skill.eea5d54f-9d79-4c03-9e84-e99af
 
 Install roslib inside of the src folder with
 
-npm install roslib
+**npm install roslib**
 
 Create a Lambda function on AWS, picking Blank function as a blueprint and setting Alexa Skills Kit as your trigger when prompted. (also make sure your region is N. Virginia in the top right corner)
 
